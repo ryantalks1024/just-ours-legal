@@ -1,30 +1,32 @@
 # Just Ours legal and support pages
 
-Ready-to-host pages for the App Store's required links: a Privacy Policy, Terms of Use (EULA), and a
-Support page. They are plain, self-contained HTML (no build step, no dependencies), so they work on
-GitHub Pages with zero configuration.
+The App Store's required legal and support pages for **Just Ours**, a private space for two people.
+Plain, self-contained HTML (no build step, no dependencies), hosted free on GitHub Pages.
 
-## Publish them for free (no domain needed)
+## Live pages
 
-1. Create a **new public** GitHub repo named **`just-ours-legal`** (public so Pages is free; this
-   keeps your app code in its own private repo).
-2. Copy `privacy.html`, `terms.html`, `support.html`, and `index.html` from this folder into the new
-   repo's root and push.
-3. In that repo: **Settings -> Pages -> Build and deployment -> Deploy from a branch**, pick `main`
-   and `/ (root)`, save. After a minute the pages are live at:
-   - `https://ryantalks1024.github.io/just-ours-legal/privacy.html`
-   - `https://ryantalks1024.github.io/just-ours-legal/terms.html`
-   - `https://ryantalks1024.github.io/just-ours-legal/support.html`
+These are published and live, and are the URLs entered in App Store Connect (Privacy Policy URL and
+Support URL):
 
-These exact URLs are already wired into the app (`JustOurs/Services/AppLinks.swift`) and are what
-you enter in App Store Connect for the Privacy Policy URL and Support URL. If you name the repo
-differently or add a custom domain later, update `AppLinks.swift` (one place) to match.
+- Privacy Policy: https://ryantalks1024.github.io/just-ours-legal/privacy.html
+- Terms of Use (EULA): https://ryantalks1024.github.io/just-ours-legal/terms.html
+- Support: https://ryantalks1024.github.io/just-ours-legal/support.html
 
-## Before you publish
+The Privacy Policy and Terms URLs are also wired into the app in `JustOurs/Services/AppLinks.swift`.
+If you rename this repo or add a custom domain, update that one file to match.
 
-- The support email throughout is `ryantalks1024@gmail.com`. Change it if you set up a different
-  address (also update `SupportContact.email` in `AppLinks.swift`).
-- In `terms.html`, the Governing law section has a note to set your specific state or country. It is
-  optional but good to specialize.
-- Keep the Privacy Policy in step with the App Store Connect privacy labels and
+## Editing
+
+Edit the `.html` files in the repo root and push to `main`; GitHub Pages redeploys automatically.
+Keep two things in sync when you change anything:
+
+- The support email is `ryantalks1024@gmail.com` across all pages and in `SupportContact.email`
+  (`AppLinks.swift`). Change it in both places if you move to a different address.
+- The Privacy Policy must match the App Store Connect privacy labels and
   `JustOurs/PrivacyInfo.xcprivacy`.
+
+The Terms are governed by the Commonwealth of Massachusetts (Governing law section).
+
+## Contact
+
+Questions or support: ryantalks1024@gmail.com
